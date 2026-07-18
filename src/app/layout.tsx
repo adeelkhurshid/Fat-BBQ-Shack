@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import { Playfair_Display, Bebas_Neue, Inter } from "next/font/google";
+import { Analytics } from '@vercel/analytics/next';
 import "./globals.css";
 
 const playfair = Playfair_Display({
@@ -122,6 +123,7 @@ export default function RootLayout({
       </head>
       <body className="min-h-full bg-charcoal text-cream font-inter antialiased">
         {children}
+        <Analytics />
       </body>
     </html>
   );
